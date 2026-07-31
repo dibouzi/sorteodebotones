@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elige tu destino</title>
+    <meta name="description" content="Un juego sencillo de suerte. Elige el botón rojo o azul y descubre tu destino.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="container">
+        <h1>Elige tu destino</h1>
+        <div id="game-area">
+            <div class="choices">
+                <button id="btn-red" class="btn red">Rojo</button>
+                <button id="btn-blue" class="btn blue">Azul</button>
+            </div>
+            <div id="result-container" class="hidden">
+                <h2 id="result-message"></h2>
+                <button id="btn-reset" class="btn reset">Volver a jugar</button>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
